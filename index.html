@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+   <style>
+th {
+  border:10px solid rgba(185, 0, 0, 0.3);
+}
+</style>
+<script>
+var quant=prompt("Escolha a quantidade de números a serem convertidos:");
+document.write("<table style=\"width:100%\">"+"\n");
+document.write(" <tr>"+"\n");
+document.write("<th>Decimal</th>"+"\n");
+document.write("<th>Octal</th>"+"\n");
+document.write("<th>Hexadecimal</th>"+"\n");
+document.write(" </tr>"+"\n");
+for(var i=0;i<quant;i++){
+document.write("<tr>"+"\n");
+document.write("<th>"+i.toString()+"</th>"+"\n");
+document.write("<th>"+i.toString(8)+"</th>"+"\n");
+document.write("<th>"+i.toString(16)+"</th>"+"\n");
+document.write(" </tr>"+"\n");
+}
+document.write("</table>");
+</script>  
+</head>
+ <body>
+</body>
+</html>
